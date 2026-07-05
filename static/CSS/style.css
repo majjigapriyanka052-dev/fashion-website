@@ -1,0 +1,260 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f8f8f8;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #b8860b;
+    font-size: 50px;
+}
+
+p {
+    font-size: 22px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b8860b;
+}
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:black;
+    color:white;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+section{
+    text-align:center;
+    padding:100px 20px;
+}
+
+button{
+    background:gold;
+    color:black;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    cursor:pointer;
+}
+h1{
+    font-size:50px;
+    color:#222;
+}
+
+h2{
+    color:#b8860b;
+}
+
+p{
+    font-size:20px;
+    color:#555;
+}
+
+button{
+    margin:10px;
+    border-radius:5px;
+}
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.product {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 15px;
+}
+
+.product img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product button{
+    width:100%;
+}
+footer{
+    background-color:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+.hero{
+     background-image: url("/static/images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: red;
+    height: 500px;
+    color: white;
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.hero h2{
+    font-size: 36px;
+    color: #FFD700;
+}
+
+.hero p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.hero {
+    background-image: url("/static/images/banner.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 500px;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: gold;
+}
+
+.hero button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+.product:hover{
+    transform: scale(1.05);
+}
+
+.product img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product button{
+    background: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+}
+.banner img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.features {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.feature-box {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    width: 250px;
+}
+.reviews {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.review {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    width: 280px;
+}
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f8f8;
+}
+
+.contact p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+<section class="categories">
+    <h2>Shop by Category</h2>
+
+    <button>👗 Women</button>
+    <button>👔 Men</button>
+    <button>🧒 Kids</button>
+</section>
